@@ -31,6 +31,9 @@ jobs:
           key: check-${{ matrix.os }}
       - run: cargo +stable fmt --check
       - run: cargo +stable clippy --locked --all-targets --all-features -- -D warnings
+      - name: Test default features
+        if: runner.os == 'Linux'
+        run: cargo +stable test --locked
       - run: cargo +stable test --locked --all-features
       - name: Check dependency policy
         if: runner.os == 'Linux'
