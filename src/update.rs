@@ -61,10 +61,10 @@ fn update_from_release(
 }
 
 pub fn notify() {
-    if option_env!("HEBBIAN_PUBLIC_CLI_RELEASE") != Some("1")
+    if !cfg!(feature = "update-notifications")
         || !io::stdout().is_terminal()
         || !io::stderr().is_terminal()
-        || std::env::var_os("HEBBIAN_NO_UPDATE_CHECK").is_some()
+        || std::env::var_os("SOURCE_DOC_LINT_NO_UPDATE_CHECK").is_some()
     {
         return;
     }
@@ -94,7 +94,7 @@ pub fn notify() {
 fn release_updater(timeout: Duration) -> UpdateBuilder {
     let mut updater = Update::configure();
     updater
-        .repo_owner("Hebbian-Robotics")
+        .repo_owner("kstonekuan")
         .repo_name(NAME)
         .bin_name(NAME)
         .current_version(INSTALLED_VERSION)

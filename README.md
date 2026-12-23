@@ -11,16 +11,18 @@ Download your platform archive from [GitHub Releases], extract it, and put
 C compiler:
 
 ```sh
-cargo install --git https://github.com/Hebbian-Robotics/source-doc-lint --tag v0.1.0 --locked
+cargo install --git https://github.com/kstonekuan/source-doc-lint --tag v0.2.0 --locked
 ```
 
 For a directly installed release binary, run `source-doc-lint update --check`
 to check for a new version, or `source-doc-lint update` to download, verify,
 and install it. Use the original installation tool for a managed copy.
 
-On standalone release builds, successful interactive commands check GitHub
-at most once per day and suggest the update command when a newer release is
-available. Set `HEBBIAN_NO_UPDATE_CHECK=1` to skip automatic checks.
+GitHub release binaries enable the `update-notifications` Cargo feature.
+For source builds, opt in with `--features update-notifications`. When enabled,
+successful interactive commands check GitHub at most once per day and suggest
+the update command when a newer release is available. Set
+`SOURCE_DOC_LINT_NO_UPDATE_CHECK=1` to skip automatic checks.
 
 Run from the directory containing `source-doc-lint.toml`:
 
@@ -106,4 +108,4 @@ Ordinary application descriptions, CLI help, and unrelated methods named
 
 See [Contributing](CONTRIBUTING.md) for setup, checks, and how to report bugs.
 
-[GitHub Releases]: https://github.com/Hebbian-Robotics/source-doc-lint/releases
+[GitHub Releases]: https://github.com/kstonekuan/source-doc-lint/releases
