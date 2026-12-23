@@ -10,7 +10,7 @@ exclude = [
     "**/typings/**",
     "**/examples/**",
     "**/typescript-client/**",
-    "**/hebbian_rua/**",
+    "**/example_package/**",
     "**/sdk/**",
     "**/generated/**",
     "**/station_api.py",

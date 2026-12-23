@@ -91,7 +91,7 @@ fn run_fixture_update(test_case: &str) -> Result<()> {
     });
     let mut updater = Update::configure();
     updater
-        .repo_owner("Hebbian-Robotics")
+        .repo_owner("kstonekuan")
         .repo_name(NAME)
         .bin_name(NAME)
         .current_version("1.0.0")

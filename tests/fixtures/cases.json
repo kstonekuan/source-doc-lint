@@ -101,7 +101,7 @@
   {"name": "tsx-safety-label", "extension": "tsx", "source": "// SAFETY: The reference guarantees validity.\n// For the whole operation.", "findings": 0},
   {"name": "excluded-examples-demo", "extension": "ts", "directory": "examples/demo", "source": "// Unlabelled comment.", "findings": 0},
   {"name": "excluded-typescript-client-src", "extension": "ts", "directory": "typescript-client/src", "source": "// Unlabelled comment.", "findings": 0},
-  {"name": "excluded-hebbian_rua-client", "extension": "py", "directory": "hebbian_rua/client", "source": "# Unlabelled comment.", "findings": 0},
+  {"name": "excluded-example_package-client", "extension": "py", "directory": "example_package/client", "source": "# Unlabelled comment.", "findings": 0},
   {"name": "excluded-sdk-src", "extension": "rs", "directory": "sdk/src", "source": "// Unlabelled comment.", "findings": 0},
   {"name": "excluded-generated", "extension": "ts", "directory": "generated", "source": "// Unlabelled comment.", "findings": 0},
   {"name": "label-only-on-second-line", "extension": "py", "source": "# Unlabelled first line.\n# WHY: This cannot label the preceding line.", "findings": 1},
@@ -110,5 +110,5 @@
   {"name": "excluded-contracts-src", "extension": "rs", "directory": "contracts/src", "source": "// Natural API documentation.", "findings": 0},
   {"name": "excluded-packages-rua-tools", "extension": "py", "directory": "packages/rua-tools", "source": "# Natural API documentation.", "findings": 0},
   {"name": "excluded-typings", "extension": "py", "directory": "typings", "source": "# Natural API documentation.", "findings": 0},
-  {"name": "excluded-hebbian_rua", "extension": "py", "directory": "hebbian_rua", "source": "# Natural API documentation.", "findings": 0}
+  {"name": "excluded-example_package", "extension": "py", "directory": "example_package", "source": "# Natural API documentation.", "findings": 0}
 ]
